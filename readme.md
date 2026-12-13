@@ -1,0 +1,89 @@
+# Awesome Daedala [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated list of scenes, simulations, plugins and tools made with Daedala, the agent-first procedural and simulation engine for three.js and WebGPU.
+
+AI agents write Daedala scenes as TypeScript graphs of ops and GPU solvers. The same scenes cook headless in Node, where they are checked and baked, and run live in the browser.
+
+<table>
+<tr>
+<td width="25%" align="center"><a href="showcase/monsoon-alley.md"><img src="media/monsoon-alley/card.jpg" alt="A rain-soaked street at night under paper lanterns and pink and green neon signs."></a><br>Monsoon Alley</td>
+<td width="25%" align="center"><a href="showcase/ledge-cove.md"><img src="media/ledge-cove/card.jpg" alt="A pier and its float over green water at golden hour, granite ledges to the right and gulls overhead."></a><br>Ledge Cove</td>
+<td width="25%" align="center"><a href="showcase/rock-island-reef.md"><img src="media/rock-island-reef/card.jpg" alt="Two clownfish over the pale green tentacles of an anemone, with corals behind them."></a><br>Rock Island Reef</td>
+<td width="25%" align="center"><a href="showcase/night-burn.md"><img src="media/night-burn/card.jpg" alt="A crown fire running up a forested slope at night, its smoke lit orange from below under a full moon."></a><br>Night Burn</td>
+</tr>
+<tr>
+<td width="25%" align="center"><a href="showcase/daedala-garden.md"><img src="media/daedala-garden/card.jpg" alt="An autumn garden: a red maple over a pond with a stone lantern, a slab bridge and stepping stones."></a><br>Daedala Garden</td>
+<td width="25%" align="center"><a href="showcase/polis.md"><img src="media/polis/card.jpg" alt="A city from the air at golden hour along a winding river that runs out to the bay."></a><br>Polis</td>
+<td width="25%" align="center"><a href="showcase/clockmaker.md"><img src="media/clockmaker/card.jpg" alt="A lamplit workbench by a window at dusk, a half-built clock movement on it and a longcase clock beside it."></a><br>The Clockmaker's Workshop</td>
+<td width="25%" align="center"><a href="showcase/liquid-lab.md"><img src="media/liquid-lab/card.jpg" alt="A dam-break wave curling back along a tiled test tank, its crest breaking into foam and spray."></a><br>Liquid Lab</td>
+</tr>
+</table>
+
+## Contents
+
+- [Official](#official)
+- [Built-in examples](#built-in-examples)
+- [Showcase](#showcase)
+- [Plugins](#plugins)
+- [Tools and integrations](#tools-and-integrations)
+- [Learning](#learning)
+
+## Official
+
+- [Daedala](https://github.com/metavert-io/daedala) - Procedural 3D and physics simulation for AI agents to drive: scenes are TypeScript graphs, cooked, inspected and tested from the command line, with solvers on the GPU in Node and in the page.
+- [The Daedala guide](https://github.com/metavert-io/daedala/blob/main/docs/guide.md) - From install to a first project, scenes, projects, plugins, the console and agents, each step a command to copy with the output it prints; also `daedala guide`.
+- [Catalog](https://github.com/metavert-io/daedala#catalog-and-guide) - Everything Daedala can do (ops, the solvers and nodes pages import, page modules, commands, plugins and presets) with how to use each from a scene, a page, the command line and MCP; `daedala catalog` and the console's Catalog page.
+- [MCP server](https://github.com/metavert-io/daedala#for-agents) - Three tools over stdio from `daedala mcp` (`daedala_find`, `daedala_describe`, `daedala_run`) that give the same answers as the command line, with renders returned as images.
+
+## Built-in examples
+
+Each ships in the Daedala repository with its scenes, checks, bake and page. The console bakes it and builds its page the first time you open it.
+
+- [Wind tunnel](https://github.com/metavert-io/daedala/tree/main/examples/wind) - Air at 2 m/s past a twisted, pierced sculpture: the smoke solver baked into looping velocity slices, and about 1.5 million smoke particles carried through them on the GPU every frame.
+- [Growth](https://github.com/metavert-io/daedala/tree/main/examples/growth) - Gold veins routed by shortest paths from about 3,000 tips to three roots over a ceramic figure, then beads and small white blossoms; time is a slider that loops.
+- [Scrubbable destruction](https://github.com/metavert-io/daedala/tree/main/examples/destruction) - A Doric porch built stone by stone with the hard-surface ops, cut into Voronoi pieces and knocked down by a boulder with the rigid solver; the page plays the collapse in the vertex shader, so time runs either way.
+- [Sand figure](https://github.com/metavert-io/daedala/tree/main/examples/sand) - A seated figure of 67,786 grains lets go as a front sweeps through it, blows downwind under the MPM solver and builds itself again, drawn as about a million lit grains you can brush loose.
+- [Eroded world](https://github.com/metavert-io/daedala/tree/main/examples/erosion) - An 8 km island raised by colliding plates, carved by rivers over three million years and worn by rain, with half a million raindrops running down its flow field into rivers and lakes.
+- [First scenes](https://github.com/metavert-io/daedala/tree/main/examples/hello) - The starter: hills with a pond, rocks and a vine, a city block from the `facade` op, tower impostors and baked vertex animation, each shown beside the code that made it and its checks.
+- [Liquid lab](https://github.com/metavert-io/daedala/tree/main/examples/liquid-lab) - Water in 3D solved live on the GPU: a dam break, jets and floating crates in a glass tank, a notch in a sea cliff and a pier's pile in swell, drawn as a surface, a mesh or particles.
+
+## Showcase
+
+Sample projects made with Daedala by its authors. Each page has pictures, what is simulated, and the ops and solvers the project uses.
+
+- [Monsoon Alley](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/monsoon-alley.md) - A street at night in a monsoon cloudburst: the flood, the wind, 99 swinging cables, awnings and laundry, spray and a falling sign, all solved live in the page.
+- [Ledge Cove](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/ledge-cove.md) - A granite cove at the turn of the tide: a pier and a float with a dinghy on its lines, tide pools that fill and drain, rockweed and spray, from calm to a gale.
+- [Rock Island Reef](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/rock-island-reef.md) - A dive from limestone islands down a coral wall: reef life grown and settled without overlaps, schools of fish in a current, caustics and light lost by wavelength under water.
+- [Night Burn](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/night-burn.md) - A conifer forest before, during and after a wildfire at night: lightning, fire spread, flames and smoke as a fluid, embers, an air tanker's drop and the years of regrowth.
+- [Daedala Garden](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/daedala-garden.md) - A Japanese garden whose stones, plants, textures and models all come from Daedala graphs, with the stream, the waterfall, the ripples and a wading heron running live.
+- [Polis](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/polis.md) - A world and city simulation, not a game: deep time shapes a region, then a town grows into a city over about 900 years, with its economy, transport, a great fire, ships and night.
+- [The Clockmaker's Workshop](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/clockmaker.md) - A clockmaker's bench at evening, every wheel, plate and case board made with the hard-surface ops; the pendulum, the escapement and the gear train run live.
+- [Liquid Lab](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/liquid-lab.md) - The daylight test tank the 3D liquid solver was developed in: dam breaks, jets and floating crates, drawn as a screen-space surface, a GPU mesh or the particles.
+
+## Plugins
+
+Plugins add ops, solvers, page nodes, commands and presets. A plugin is listed here when it loads with `daedala plugin add <source>` and passes its own checks; see [Contributing](#contributing).
+
+- [contours](https://github.com/metavert-io/daedala/tree/main/examples/plugins/contours) - Example plugin made with `daedala plugin new`: an op that steps heights into terraces and a page node that draws contour lines, with a preset, check scenes and a unit test.
+
+## Tools and integrations
+
+- [Claude Code](https://github.com/metavert-io/daedala/tree/main/skill/daedala) - Add the server with `claude mcp add daedala -- daedala mcp` and install the Daedala skill (`daedala skill` says where it is), which teaches agents to find and read ops, keep checks in the scene and look at renders.
+- [Other MCP clients](https://github.com/metavert-io/daedala/blob/main/docs/guide.md#9-agents-mcp-and-the-skill) - Any client that reads an `mcpServers` file runs `daedala mcp` the same way; each run is logged with the client's name, so the console shows which agent did what.
+- [Vite plugin](https://github.com/metavert-io/daedala/blob/main/src/plugins/vite.js) - `daedala/vite` resolves a page's `daedala:<plugin>/solvers` and `daedala:<plugin>/nodes` imports, lets the dev server read plugin folders and keeps one copy of three.js.
+- [Console](https://github.com/metavert-io/daedala#console) - A local web app (`daedala console`) for your projects: graphs with every node's state, live activity by agent, checks, params, cache, profiling, plugins and each project's page.
+
+## Learning
+
+- [The first project](https://github.com/metavert-io/daedala/blob/main/docs/guide.md#3-the-first-project) - Make a project with `daedala init`: a first scene with two checks, how to run them and how to give the project a thumbnail.
+- [Scenes and graphs](https://github.com/metavert-io/daedala/blob/main/docs/guide.md#4-scenes-and-graphs) - How a graph is written, and how to find an op and read its settings before using it.
+- [Cook, render, inspect, test](https://github.com/metavert-io/daedala/blob/main/docs/guide.md#5-cook-render-inspect-test) - Look at any node's result as numbers and as a picture, and run a scene's checks, from the command line.
+- [Projects, bakes and params](https://github.com/metavert-io/daedala/blob/main/docs/guide.md#6-projects) - The `daedala.json` manifest, bakes, the run log, history and params people can turn without editing a scene.
+- [Writing a plugin](https://github.com/metavert-io/daedala#writing-a-plugin) - `daedala plugin new <name>` scaffolds an op, a page node, a check scene, a unit test and a README; names, presets, commands and caching explained.
+- [Writing an op](https://github.com/metavert-io/daedala/blob/main/examples/plugins/contours/ops/terrace.js) - A small op to copy: name, version, category, summary, inputs, typed settings, an example, pitfalls and `cook`, the same shape as the ops in `src/ops`.
+- [Tested physics](https://github.com/metavert-io/daedala#tested-physics) - What each solver is checked against, from Ritter's dam break and the catenary to flame heights and fire spread rates.
+- [Troubleshooting](https://github.com/metavert-io/daedala/blob/main/docs/guide.md#10-troubleshooting) - What common errors mean and what to run next; every error carries a code, a message and usually a hint.
+
+## Contributing
+
+Contributions welcome. Read the [contribution guidelines](contributing.md) first.
