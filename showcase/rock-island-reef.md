@@ -1,6 +1,6 @@
 # Rock Island Reef
 
-![Two clownfish over the pale green tentacles of an anemone, with corals and rock behind them](../media/rock-island-reef/clownfish.jpg)
+![Two clownfish over the pale green tentacles of an anemone, with brain corals and sea fans behind them](../media/rock-island-reef/clownfish.jpg)
 
 A dive on an invented tropical reef, made with [Daedala](https://github.com/metavert-io/daedala) and shown live in three.js WebGPU. Limestone islands are cut under at the waterline by the tide, with jungle spilling down their sides, over a turquoise lagoon; below are a reef of spurs and grooves in sunlight, a wall dropping into blue, and a corner where the current runs. Daedala grows the reef and its life beforehand; the water, the light, the current and the animals are simulated live in the page.
 

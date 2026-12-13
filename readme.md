@@ -15,7 +15,6 @@ AI agents write Daedala scenes as TypeScript graphs of ops and GPU solvers. The 
 <td width="25%" align="center"><a href="showcase/daedala-garden.md"><img src="media/daedala-garden/card.jpg" alt="An autumn garden: a red maple over a pond with a stone lantern, a slab bridge and stepping stones."></a><br>Daedala Garden</td>
 <td width="25%" align="center"><a href="showcase/polis.md"><img src="media/polis/card.jpg" alt="A city from the air at golden hour along a winding river that runs out to the bay."></a><br>Polis</td>
 <td width="25%" align="center"><a href="showcase/clockmaker.md"><img src="media/clockmaker/card.jpg" alt="A lamplit workbench by a window at dusk, a half-built clock movement on it and a longcase clock beside it."></a><br>The Clockmaker's Workshop</td>
-<td width="25%" align="center"><a href="showcase/liquid-lab.md"><img src="media/liquid-lab/card.jpg" alt="A dam-break wave curling back along a tiled test tank, its crest breaking into foam and spray."></a><br>Liquid Lab</td>
 </tr>
 </table>
 
@@ -58,7 +57,6 @@ Sample projects made with Daedala by its authors. Each page has pictures, what i
 - [Daedala Garden](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/daedala-garden.md) - A Japanese garden whose stones, plants, textures and models all come from Daedala graphs, with the stream, the waterfall, the ripples and a wading heron running live.
 - [Polis](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/polis.md) - A world and city simulation, not a game: deep time shapes a region, then a town grows into a city over about 900 years, with its economy, transport, a great fire, ships and night.
 - [The Clockmaker's Workshop](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/clockmaker.md) - A clockmaker's bench at evening, every wheel, plate and case board made with the hard-surface ops; the pendulum, the escapement and the gear train run live.
-- [Liquid Lab](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/liquid-lab.md) - The daylight test tank the 3D liquid solver was developed in: dam breaks, jets and floating crates, drawn as a screen-space surface, a GPU mesh or the particles.
 
 ## Plugins
 
