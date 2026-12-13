@@ -31,8 +31,8 @@ AI agents write Daedala scenes as TypeScript graphs of ops and GPU solvers. The 
 
 - [Daedala](https://github.com/metavert-io/daedala) - Procedural 3D and physics simulation for AI agents to drive: scenes are TypeScript graphs, cooked, inspected and tested from the command line, with solvers on the GPU in Node and in the page.
 - [The Daedala guide](https://github.com/metavert-io/daedala/blob/main/docs/guide.md) - From install to a first project, scenes, projects, plugins, the console and agents, each step a command to copy with the output it prints; also `daedala guide`.
-- [Catalog](https://github.com/metavert-io/daedala#catalog-and-guide) - Everything Daedala can do (ops, the solvers and nodes pages import, page modules, commands, plugins and presets) with how to use each from a scene, a page, the command line and MCP; `daedala catalog` and the console's Catalog page.
-- [MCP server](https://github.com/metavert-io/daedala#for-agents) - Three tools over stdio from `daedala mcp` (`daedala_find`, `daedala_describe`, `daedala_run`) that give the same answers as the command line, with renders returned as images.
+- [Catalog](https://github.com/metavert-io/daedala#documentation) - Everything Daedala can do (ops, the solvers and nodes pages import, page modules, commands, plugins and presets) with how to use each from a scene, a page, the command line and MCP; `daedala catalog` and the console's Catalog page.
+- [MCP server](https://github.com/metavert-io/daedala#using-daedala-from-an-agent) - Three tools over stdio from `daedala mcp` (`daedala_find`, `daedala_describe`, `daedala_run`) that give the same answers as the command line, with renders returned as images.
 
 ## Built-in examples
 
@@ -69,7 +69,7 @@ Plugins add ops, solvers, page nodes, commands and presets. A plugin is listed h
 - [Claude Code](https://github.com/metavert-io/daedala/tree/main/skill/daedala) - Add the server with `claude mcp add daedala -- daedala mcp` and install the Daedala skill (`daedala skill` says where it is), which teaches agents to find and read ops, keep checks in the scene and look at renders.
 - [Other MCP clients](https://github.com/metavert-io/daedala/blob/main/docs/guide.md#9-agents-mcp-and-the-skill) - Any client that reads an `mcpServers` file runs `daedala mcp` the same way; each run is logged with the client's name, so the console shows which agent did what.
 - [Vite plugin](https://github.com/metavert-io/daedala/blob/main/src/plugins/vite.js) - `daedala/vite` resolves a page's `daedala:<plugin>/solvers` and `daedala:<plugin>/nodes` imports, lets the dev server read plugin folders and keeps one copy of three.js.
-- [Console](https://github.com/metavert-io/daedala#console) - A local web app (`daedala console`) for your projects: graphs with every node's state, live activity by agent, checks, params, cache, profiling, plugins and each project's page.
+- [Console](https://github.com/metavert-io/daedala#the-console) - A local web app (`daedala console`) for your projects: graphs with every node's state, live activity by agent, checks, params, cache, profiling, plugins and each project's page.
 
 ## Learning
 
@@ -77,9 +77,9 @@ Plugins add ops, solvers, page nodes, commands and presets. A plugin is listed h
 - [Scenes and graphs](https://github.com/metavert-io/daedala/blob/main/docs/guide.md#4-scenes-and-graphs) - How a graph is written, and how to find an op and read its settings before using it.
 - [Cook, render, inspect, test](https://github.com/metavert-io/daedala/blob/main/docs/guide.md#5-cook-render-inspect-test) - Look at any node's result as numbers and as a picture, and run a scene's checks, from the command line.
 - [Projects, bakes and params](https://github.com/metavert-io/daedala/blob/main/docs/guide.md#6-projects) - The `daedala.json` manifest, bakes, the run log, history and params people can turn without editing a scene.
-- [Writing a plugin](https://github.com/metavert-io/daedala#writing-a-plugin) - `daedala plugin new <name>` scaffolds an op, a page node, a check scene, a unit test and a README; names, presets, commands and caching explained.
+- [Writing a plugin](https://github.com/metavert-io/daedala/blob/main/docs/reference.md#writing-a-plugin) - `daedala plugin new <name>` scaffolds an op, a page node, a check scene, a unit test and a README; names, presets, commands and caching explained.
 - [Writing an op](https://github.com/metavert-io/daedala/blob/main/examples/plugins/contours/ops/terrace.js) - A small op to copy: name, version, category, summary, inputs, typed settings, an example, pitfalls and `cook`, the same shape as the ops in `src/ops`.
-- [Tested physics](https://github.com/metavert-io/daedala#tested-physics) - What each solver is checked against, from Ritter's dam break and the catenary to flame heights and fire spread rates.
+- [Tested physics](https://github.com/metavert-io/daedala/blob/main/docs/reference.md#tested-physics) - What each solver is checked against, from Ritter's dam break and the catenary to flame heights and fire spread rates.
 - [Troubleshooting](https://github.com/metavert-io/daedala/blob/main/docs/guide.md#10-troubleshooting) - What common errors mean and what to run next; every error carries a code, a message and usually a hint.
 
 ## Contributing
