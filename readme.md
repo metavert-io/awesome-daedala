@@ -6,15 +6,15 @@ AI agents write Daedala scenes as TypeScript graphs of ops and GPU solvers. The 
 
 <table>
 <tr>
-<td width="25%" align="center"><a href="showcase/monsoon-alley.md"><img src="media/monsoon-alley/card.jpg" alt="A rain-soaked street at night under paper lanterns and pink and green neon signs."></a><br>Monsoon Alley</td>
-<td width="25%" align="center"><a href="showcase/ledge-cove.md"><img src="media/ledge-cove/card.jpg" alt="A pier and its float over green water at golden hour, granite ledges to the right and gulls overhead."></a><br>Ledge Cove</td>
-<td width="25%" align="center"><a href="showcase/rock-island-reef.md"><img src="media/rock-island-reef/card.jpg" alt="Two clownfish over the pale green tentacles of an anemone, with corals behind them."></a><br>Rock Island Reef</td>
-<td width="25%" align="center"><a href="showcase/night-burn.md"><img src="media/night-burn/card.jpg" alt="A crown fire running up a forested slope at night, its smoke lit orange from below under a full moon."></a><br>Night Burn</td>
+<td width="25%" align="center"><a href="https://github.com/metavert-io/monsoon-alley"><img src="media/monsoon-alley/card.jpg" alt="A rain-soaked street at night under paper lanterns and pink and green neon signs."></a><br>Monsoon Alley</td>
+<td width="25%" align="center"><a href="https://github.com/metavert-io/ledge-cove"><img src="media/ledge-cove/card.jpg" alt="A pier and its float over green water at golden hour, granite ledges to the right and gulls overhead."></a><br>Ledge Cove</td>
+<td width="25%" align="center"><a href="https://github.com/metavert-io/rock-island-reef"><img src="media/rock-island-reef/card.jpg" alt="Two clownfish over the pale green tentacles of an anemone, with corals behind them."></a><br>Rock Island Reef</td>
+<td width="25%" align="center"><a href="https://github.com/metavert-io/night-burn"><img src="media/night-burn/card.jpg" alt="A crown fire running up a forested slope at night, its smoke lit orange from below under a full moon."></a><br>Night Burn</td>
 </tr>
 <tr>
-<td width="25%" align="center"><a href="showcase/daedala-garden.md"><img src="media/daedala-garden/card.jpg" alt="An autumn garden: a red maple over a pond with a stone lantern, a slab bridge and stepping stones."></a><br>Daedala Garden</td>
-<td width="25%" align="center"><a href="showcase/polis.md"><img src="media/polis/card.jpg" alt="A city from the air at golden hour along a winding river that runs out to the bay."></a><br>Polis</td>
-<td width="25%" align="center"><a href="showcase/clockmaker.md"><img src="media/clockmaker/card.jpg" alt="A lamplit workbench by a window at dusk, a half-built clock movement on it and a longcase clock beside it."></a><br>The Clockmaker's Workshop</td>
+<td width="25%" align="center"><a href="https://github.com/metavert-io/daedala-garden"><img src="media/daedala-garden/card.jpg" alt="An autumn garden: a red maple over a pond with a stone lantern, a slab bridge and stepping stones."></a><br>Daedala Garden</td>
+<td width="25%" align="center"><a href="https://github.com/metavert-io/polis"><img src="media/polis/card.jpg" alt="A city from the air at golden hour along a winding river that runs out to the bay."></a><br>Polis</td>
+<td width="25%" align="center"><a href="https://github.com/metavert-io/clockmaker"><img src="media/clockmaker/card.jpg" alt="A lamplit workbench by a window at dusk, a half-built clock movement on it and a longcase clock beside it."></a><br>The Clockmaker's Workshop</td>
 </tr>
 </table>
 
@@ -50,13 +50,13 @@ Each ships in the Daedala repository with its scenes, checks, bake and page. The
 
 Sample projects made with Daedala by its authors. Each page has pictures, what is simulated, and the ops and solvers the project uses.
 
-- [Monsoon Alley](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/monsoon-alley.md) - A street at night in a monsoon cloudburst: the flood, the wind, 99 swinging cables, awnings and laundry, spray and a falling sign, all solved live in the page.
-- [Ledge Cove](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/ledge-cove.md) - A granite cove at the turn of the tide: a pier and a float with a dinghy on its lines, tide pools that fill and drain, rockweed and spray, from calm to a gale.
-- [Rock Island Reef](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/rock-island-reef.md) - A dive from limestone islands down a coral wall: reef life grown and settled without overlaps, schools of fish in a current, caustics and light lost by wavelength under water.
-- [Night Burn](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/night-burn.md) - A conifer forest before, during and after a wildfire at night: lightning, fire spread, flames and smoke as a fluid, embers, an air tanker's drop and the years of regrowth.
-- [Daedala Garden](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/daedala-garden.md) - A Japanese garden whose stones, plants, textures and models all come from Daedala graphs, with the stream, the waterfall, the ripples and a wading heron running live.
-- [Polis](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/polis.md) - A world and city simulation, not a game: deep time shapes a region, then a town grows into a city over about 900 years, with its economy, transport, a great fire, ships and night.
-- [The Clockmaker's Workshop](https://github.com/metavert-io/awesome-daedala/blob/main/showcase/clockmaker.md) - A clockmaker's bench at evening, every wheel, plate and case board made with the hard-surface ops; the pendulum, the escapement and the gear train run live.
+- [Monsoon Alley](https://github.com/metavert-io/monsoon-alley) - A street at night in a monsoon cloudburst: the flood, the wind, 99 swinging cables, awnings and laundry, spray and a falling sign, all solved live in the page.
+- [Ledge Cove](https://github.com/metavert-io/ledge-cove) - A granite cove at the turn of the tide: a pier and a float with a dinghy on its lines, tide pools that fill and drain, rockweed and spray, from calm to a gale.
+- [Rock Island Reef](https://github.com/metavert-io/rock-island-reef) - A dive from limestone islands down a coral wall: reef life grown and settled without overlaps, schools of fish in a current, caustics and light lost by wavelength under water.
+- [Night Burn](https://github.com/metavert-io/night-burn) - A conifer forest before, during and after a wildfire at night: lightning, fire spread, flames and smoke as a fluid, embers, an air tanker's drop and the years of regrowth.
+- [Daedala Garden](https://github.com/metavert-io/daedala-garden) - A Japanese garden whose stones, plants, textures and models all come from Daedala graphs, with the stream, the waterfall, the ripples and a wading heron running live.
+- [Polis](https://github.com/metavert-io/polis) - A world and city simulation, not a game: deep time shapes a region, then a town grows into a city over about 900 years, with its economy, transport, a great fire, ships and night.
+- [The Clockmaker's Workshop](https://github.com/metavert-io/clockmaker) - A clockmaker's bench at evening, every wheel, plate and case board made with the hard-surface ops; the pendulum, the escapement and the gear train run live.
 
 ## Plugins
 

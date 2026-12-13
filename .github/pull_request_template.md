@@ -17,9 +17,9 @@
 
 For a showcase entry:
 
-- [ ] At least one screenshot of the real thing running is linked below or added in `media/<slug>/` (JPEG, at most 1600 pixels wide and 250 KB, no debug overlays).
+- [ ] At least one screenshot of the real thing running is linked below. A gallery card goes in `media/<slug>/card.jpg` (JPEG, at most 1600 pixels wide and 250 KB, no debug overlays).
 - [ ] Every picture has alt text that says what it shows.
-- [ ] If it has a page here, `showcase/<slug>.md` lists the Daedala ops and solvers it uses.
+- [ ] The project's own README lists the Daedala ops and solvers it uses.
 
 For a plugin:
 
