@@ -15,6 +15,7 @@ AI agents write Daedala scenes as TypeScript graphs of ops and GPU solvers. The 
 <td width="25%" align="center"><a href="https://github.com/metavert-io/daedala-garden"><img src="media/daedala-garden/card.jpg" alt="An autumn garden: a red maple over a pond with a stone lantern, a slab bridge and stepping stones."></a><br>Daedala Garden</td>
 <td width="25%" align="center"><a href="https://github.com/metavert-io/polis"><img src="media/polis/card.jpg" alt="A city from the air at golden hour along a winding river that runs out to the bay."></a><br>Polis</td>
 <td width="25%" align="center"><a href="https://github.com/metavert-io/clockmaker"><img src="media/clockmaker/card.jpg" alt="A lamplit workbench by a window at dusk, a half-built clock movement on it and a longcase clock beside it."></a><br>The Clockmaker's Workshop</td>
+<td width="25%" align="center"><a href="https://github.com/metavert-io/icefall"><img src="media/icefall/card.jpg" alt="Looking north from high on an invented peak on a clear day: snowy slopes in front, a green valley and layered ranges beyond."></a><br>Icefall</td>
 </tr>
 </table>
 
@@ -48,7 +49,7 @@ Each ships in the Daedala repository with its scenes, checks, bake and page. The
 
 ## Showcase
 
-Sample projects made with Daedala by its authors. Each page has pictures, what is simulated, and the ops and solvers the project uses.
+Sample projects made with Daedala by its authors. Each links to its repository, whose README has the demo reel, pictures, what is simulated, and the ops and solvers the project uses.
 
 - [Monsoon Alley](https://github.com/metavert-io/monsoon-alley) - A street at night in a monsoon cloudburst: the flood, the wind, 99 swinging cables, awnings and laundry, spray and a falling sign, all solved live in the page.
 - [Ledge Cove](https://github.com/metavert-io/ledge-cove) - A granite cove at the turn of the tide: a pier and a float with a dinghy on its lines, tide pools that fill and drain, rockweed and spray, from calm to a gale.
@@ -57,6 +58,7 @@ Sample projects made with Daedala by its authors. Each page has pictures, what i
 - [Daedala Garden](https://github.com/metavert-io/daedala-garden) - A Japanese garden whose stones, plants, textures and models all come from Daedala graphs, with the stream, the waterfall, the ripples and a wading heron running live.
 - [Polis](https://github.com/metavert-io/polis) - A world and city simulation, not a game: deep time shapes a region, then a town grows into a city over about 900 years, with its economy, transport, a great fire, ships and night.
 - [The Clockmaker's Workshop](https://github.com/metavert-io/clockmaker) - A clockmaker's bench at evening, every wheel, plate and case board made with the hard-surface ops; the pendulum, the escapement and the gear train run live.
+- [Icefall](https://github.com/metavert-io/icefall) - A climb up an invented peak and its glacier: crevasses and a long snowbridge, an icefall of seracs, a craggy headwall with water ice, cornices built by the wind, and fixed ropes where a climber would clip in, with snow and wind that follow the weather you set.
 
 ## Plugins
 
