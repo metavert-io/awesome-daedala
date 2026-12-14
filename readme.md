@@ -17,6 +17,9 @@ AI agents write Daedala scenes as TypeScript graphs of ops and GPU solvers. The 
 <td width="25%" align="center"><a href="https://github.com/metavert-io/clockmaker"><img src="media/clockmaker/card.jpg" alt="A lamplit workbench by a window at dusk, a half-built clock movement on it and a longcase clock beside it."></a><br>The Clockmaker's Workshop</td>
 <td width="25%" align="center"><a href="https://github.com/metavert-io/icefall"><img src="media/icefall/card.jpg" alt="Looking north from high on an invented peak on a clear day: snowy slopes in front, a green valley and layered ranges beyond."></a><br>Icefall</td>
 </tr>
+<tr>
+<td width="25%" align="center"><a href="https://github.com/metavert-io/rigmarole"><img src="media/rigmarole/card.jpg" alt="An attic workbench by a sunlit window: wooden rails and a brass wire helix, a line of dominoes up to a book, a candle, and a copper urn steaming over a teacup."></a><br>Rigmarole</td>
+</tr>
 </table>
 
 ## Contents
@@ -59,6 +62,7 @@ Sample projects made with Daedala by its authors. Each links to its repository, 
 - [Polis](https://github.com/metavert-io/polis) - A world and city simulation, not a game: deep time shapes a region, then a town grows into a city over about 900 years, with its economy, transport, a great fire, ships and night.
 - [The Clockmaker's Workshop](https://github.com/metavert-io/clockmaker) - A clockmaker's bench at evening, every wheel, plate and case board made with the hard-surface ops; the pendulum, the escapement and the gear train run live.
 - [Icefall](https://github.com/metavert-io/icefall) - A climb up an invented peak and its glacier: crevasses and a long snowbridge, an icefall of seracs, a craggy headwall with water ice, cornices built by the wind, and fixed ropes where a climber would clip in, with snow and wind that follow the weather you set.
+- [Rigmarole](https://github.com/metavert-io/rigmarole) - A chain-reaction machine of twenty-six stages on an attic bench that makes a cup of tea at dawn, simulated in one run of the machine op: rigid bodies, ropes, gears, fuses and bellows, with cloth, water and sand coupled, every part colliding as it is drawn.
 
 ## Plugins
 
