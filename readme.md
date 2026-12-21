@@ -20,6 +20,7 @@ AI agents write Daedala scenes as TypeScript graphs of ops and GPU solvers. The 
 <tr>
 <td width="25%" align="center"><a href="https://github.com/metavert-io/rigmarole"><img src="media/rigmarole/card.jpg" alt="An attic workbench by a sunlit window: wooden rails and a brass wire helix, a line of dominoes up to a book, a candle, and a copper urn steaming over a teacup."></a><br>Rigmarole</td>
 <td width="25%" align="center"><a href="https://github.com/metavert-io/ember-wash"><img src="media/ember-wash/card.jpg" alt="Two campers in folding chairs roasting hot dogs over a campfire at night, a lantern on the cooler between them and a dark desert range under the stars."></a><br>Ember Wash</td>
+<td width="25%" align="center"><a href="https://github.com/metavert-io/wrackline"><img src="media/wrackline/card.jpg" alt="Dawn on a pocket beach: rippled pale sand down to the swash, the low sun over the sea and a dark cliffed headland on the right."></a><br>Wrackline</td>
 </tr>
 </table>
 
@@ -65,6 +66,7 @@ Sample projects made with Daedala by its authors. Each links to its repository, 
 - [Icefall](https://github.com/metavert-io/icefall) - A climb up an invented peak and its glacier: crevasses and a long snowbridge, an icefall of seracs, a craggy headwall with water ice, cornices built by the wind, and fixed ropes where a climber would clip in, with snow and wind that follow the weather you set.
 - [Rigmarole](https://github.com/metavert-io/rigmarole) - A chain-reaction machine of twenty-six stages on an attic bench that makes a cup of tea at dawn, simulated in one run of the machine op: rigid bodies, ropes, gears, fuses and bellows, with cloth, water and sand coupled, every part colliding as it is drawn.
 - [Ember Wash](https://github.com/metavert-io/ember-wash) - A desert campfire built from kindling at dusk: two campers build and tend the fire stick by stick while a dog waits for the hot dogs, the fire burning through fuel, air and heat piece by piece, under an invented desert's ranges and the Milky Way.
+- [Wrackline](https://github.com/metavert-io/wrackline) - A pocket beach the morning after a storm, on surf solvers ported from Swash: the swell breaking over the bar and on the shore, run-up and backwash over sand that wets and dries, swash marks and foam lines, and a driftwood log and a float carried up the beach as the tide rises.
 
 ## Plugins
 
