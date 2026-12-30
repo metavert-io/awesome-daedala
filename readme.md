@@ -23,6 +23,9 @@ AI agents write Daedala scenes as TypeScript graphs of ops and GPU solvers. The 
 <td width="25%" align="center"><a href="https://github.com/metavert-io/wrackline"><img src="media/wrackline/card.jpg" alt="Dawn on a pocket beach: rippled pale sand down to the swash, the low sun over the sea and a dark cliffed headland on the right."></a><br>Wrackline</td>
 <td width="25%" align="center"><a href="https://github.com/metavert-io/gather"><img src="media/gather/card.jpg" alt="A clear glass bowl with cobalt flecks and wound white stripes on a stone table in low sun, a net of blue light in its long shadow."></a><br>Gather</td>
 </tr>
+<tr>
+<td width="25%" align="center"><a href="https://github.com/metavert-io/kumiko"><img src="media/kumiko/card.jpg" alt="A star of wooden lattice hanging in a dark tea room, lit from inside, its hemp-leaf pattern thrown over the walls and the table."></a><br>Kumiko</td>
+</tr>
 </table>
 
 ## Contents
@@ -69,6 +72,7 @@ Sample projects made with Daedala by its authors. Each links to its repository, 
 - [Ember Wash](https://github.com/metavert-io/ember-wash) - A desert campfire built from kindling at dusk: two campers build and tend the fire stick by stick while a dog waits for the hot dogs, the fire burning through fuel, air and heat piece by piece, under an invented desert's ranges and the Milky Way.
 - [Wrackline](https://github.com/metavert-io/wrackline) - A pocket beach the morning after a storm, on surf solvers ported from Swash: the swell breaking over the bar and on the shore, run-up and backwash over sand that wets and dries, swash marks and foam lines, and a driftwood log and a float carried up the beach as the tide rises.
 - [Gather](https://github.com/metavert-io/gather) - A glass bowl made from the furnace to the morning sun: hot glass solved as a stiffening liquid, twisted, blown and spun open, with light traced through its walls, and a turn at the pipe to make your own.
+- [Kumiko](https://github.com/metavert-io/kumiko) - Lanterns and a screen of Japanese wooden lattice in a tea room, their light traced live through every strip by the lattice solver: a star, a drum, a vase, a tower, twenty hinged panels that fold shut, and how a panel is made.
 
 ## Plugins
 
