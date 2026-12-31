@@ -26,6 +26,7 @@ AI agents write Daedala scenes as TypeScript graphs of ops and GPU solvers. The 
 <tr>
 <td width="25%" align="center"><a href="https://github.com/metavert-io/kumiko"><img src="media/kumiko/card.jpg" alt="A star of wooden lattice hanging in a dark tea room, lit from inside, its hemp-leaf pattern thrown over the walls and the table."></a><br>Kumiko</td>
 <td width="25%" align="center"><a href="https://github.com/metavert-io/shatterlab"><img src="media/shatterlab/card.jpg" alt="A steel ball just through a pane of window glass in a metal frame: cracks run out from the hole to every edge and the first shards are coming loose."></a><br>Shatterlab</td>
+<td width="25%" align="center"><a href="https://github.com/metavert-io/ebru"><img src="media/ebru/card.jpg" alt="A wooden tray of marbled colour seen from above, blue, black, red, ochre and white drawn into arches and wound into twelve nests."></a><br>Ebru</td>
 </tr>
 </table>
 
@@ -75,6 +76,7 @@ Sample projects made with Daedala by its authors. Each links to its repository, 
 - [Gather](https://github.com/metavert-io/gather) - A glass bowl made from the furnace to the morning sun: hot glass solved as a stiffening liquid, twisted, blown and spun open, with light traced through its walls, and a turn at the pipe to make your own.
 - [Kumiko](https://github.com/metavert-io/kumiko) - Lanterns and a screen of Japanese wooden lattice in a tea room, their light traced live through every strip by the lattice solver: a star, a drum, a vase, a tower, twenty hinged panels that fold shut, and how a panel is made.
 - [Shatterlab](https://github.com/metavert-io/shatterlab) - A materials lab where an air cannon fires one steel ball through glass, porcelain, ice and wood, with metal, clay, concrete and brick beside them: crack networks, solids that split along their grain, mortar that gives before the bricks, metal that folds, checked against published measurements, and a live shot of your own.
+- [Ebru](https://github.com/metavert-io/ebru) - Turkish marbling on a bath of thickened water, on the marbling solver: colours that push each other aside as crowded films do, drawn with a needle or a comb and lifted off on paper, with six traditional patterns to watch and a bath to make your own.
 
 ## Plugins
 
